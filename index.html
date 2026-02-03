@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hospital Appointment Booking System</title>
+<style>
+body { margin:0; font-family: Arial,sans-serif; background-color:#f2f8f9; color:#333; min-height:100vh; display:flex; flex-direction:column; }
+/* NAVIGATION */
+nav { background-color:#0a7c86; padding:15px; display:flex; justify-content:space-between; align-items:center; }
+nav h2 { color:white; margin:0; }
+nav ul { list-style:none; display:flex; gap:20px; margin:0; padding:0; }
+nav ul li a { color:white; text-decoration:none; font-weight:bold; cursor:pointer; }
+nav ul li a:hover { text-decoration:underline; }
+main { padding:40px; flex:1; }
+section { display:none; padding:40px; border-radius:12px; }
+section.active { display:block; }
+/* HOME */
+#home { background-color:#e6f4f5; text-align:center; }
+#home h1 { color:#0a7c86; font-size:36px; }
+#home h2 { color:#095f66; font-weight:normal; }
+#home p { font-size:18px; line-height:1.6; margin-top:15px; }
+/* ABOUT */
+#about { background-color:#f8faff; max-width:750px; margin:auto; }
+.about-form { background-color:white; padding:30px; border-radius:12px; box-shadow:0 0 15px rgba(0,0,0,0.1); }
+.about-box { padding:20px; border-radius:10px; margin-bottom:20px; }
+.about-system { background-color:#e6f4f5; } .about-system h3 { color:#0a7c86; }
+.academic-focus { background-color:#eef2ff; } .academic-focus h3 { color:#3b5bcc; }
+.our-mission { background-color:#f0fff4; } .our-mission h3 { color:#2f855a; }
+/* SERVICES */
+#services { background-color:white; text-align:center; }
+#services h3 { color:#0a7c86; margin-bottom:20px; }
+#services ul { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; padding-left:0; }
+#services li { list-style:none; background-color:#e6f4f5; color:#095f66; padding:15px 20px; border-radius:10px; font-size:16px; display:flex; align-items:center; gap:10px; min-width:200px; box-shadow:0 3px 6px rgba(0,0,0,0.1); transition:transform 0.2s, background-color 0.2s; }
+#services li:hover { transform:translateY(-5px); background-color:#d0eff2; }
+.service-icon { font-size:20px; }
+/* CONTACT */
+#contact h3 { text-align:center; color:#0a7c86; margin-bottom:25px; }
+form { background-color:white; padding:25px; max-width:400px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1); margin:auto; }
+input, select, button { width:100%; padding:10px; margin-top:15px; }
+button { background-color:#0a7c86; color:white; border:none; cursor:pointer; }
+button:hover { background-color:#095f66; }
+.error { color:red; margin-top:10px; }
+.success { color:green; margin-top:10px; }
+.print-data { background-color:#e6f4f5; padding:20px; margin-top:20px; border-radius:10px; max-width:400px; margin-left:auto; margin-right:auto; font-size:16px; }
+footer { background-color:#0a7c86; color:white; text-align:center; padding:15px; }
+</style>
+</head>
+<body>
+
+<nav>
+<h2>Hospital Appointment</h2>
+<ul>
+<li><a onclick="showSection('home')">Home</a></li>
+<li><a onclick="showSection('about')">About</a></li>
+<li><a onclick="showSection('services')">Services</a></li>
+<li><a onclick="showSection('contact')">Contact</a></li>
+</ul>
+</nav>
+
+<main>
+<!-- HOME -->
+<section id="home" class="active">
+<h1>Welcome to the Hospital Appointment Booking System</h1>
+<h2>Welcome to Your Trusted Healthcare Center</h2>
+<p>We are committed to providing professional medical care with responsibility and compassion. Your health is our priority.</p>
+<p>🩺 <strong>Health Advice:</strong> Regular checkups and healthy habits help prevent serious illnesses.</p>
+<p>💊 <strong>Tip:</strong> Drink plenty of water, exercise regularly, and maintain a balanced diet for better health.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="about-form">
+<div class="about-box about-system">
+<h3>About Hospital Appointment Booking System</h3>
+<p>The Hospital Appointment Booking System is a digital platform designed to make healthcare more accessible and efficient for everyone. It allows patients to book appointments with doctors quickly and easily,  and ensure that resources are used effectively.
+
+It plays a crucial role in improving patient care by ensuring timely appointments and follow-ups. Patients can select the appropriate department.</p>
+</div>
+<div class="about-box academic-focus">
+<h3>Academic Focus</h3>
+<p>The academic focus of the Hospital Appointment Booking System is centered on improving healthcare knowledge and practices. It emphasizes understanding the importance of early diagnosis, preventive care, and effective patient management. 
+
+It also explores the principles of patient safety and medical ethics. By studying appointment workflows, learners understand how to prioritize urgent cases, maintain confidentiality, and reduce errors in medical processes. This knowledge prepares them to work responsibly in real healthcare environments.
+
+Additionally.</p>
+</div>
+<div class="about-box our-mission">
+<h3>Our Mission</h3>
+<p>The mission of the Hospital Appointment Booking System is to improve healthcare access, reduce waiting times, and enhance patient experience. By streamlining the booking process, 
+Another key mission is to promote preventive healthcare and patient education. 
+
+Finally, the system aims to leverage technology to support hospital operations, secure patient information, and provide reliable healthcare management tools. By centralizing appointments, tracking patient history, more organized, and modern medical services.</p>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h3>Our Services</h3>
+<ul>
+<li><span class="service-icon">🩺</span> Doctor Appointment Scheduling</li>
+<li><span class="service-icon">🦷</span> Specialist Consultation Booking</li>
+<li><span class="service-icon">🚨</span> Emergency Appointment Requests</li>
+<li><span class="service-icon">💻</span> Online Patient Registration</li>
+<li><span class="service-icon">🏥</span> Department-Based Appointment Selection</li>
+<li><span class="service-icon">📅</span> Appointment Date & Time Management</li>
+<li><span class="service-icon">✉️</span> Email Appointment Confirmation</li>
+<li><span class="service-icon">🩺</span> Medical Checkup Scheduling</li>
+<li><span class="service-icon">📖</span> Patient Appointment History Tracking</li>
+<li><span class="service-icon">💬</span> Healthcare Support & Guidance</li>
+<li><span class="service-icon">👩‍⚕️</span> Doctor Availability Management</li>
+<li><span class="service-icon">🔒</span> Secure Patient Information Handling</li>
+</ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h3>Book an Appointment</h3>
+<form id="appointmentForm">
+<input type="text" id="name" placeholder="Full Name">
+<input type="number" id="age" min="0" placeholder="Age">
+<input type="tel" id="phone" placeholder="Phone Number">
+<input type="text" id="email" placeholder="Email Address">
+<select id="department">
+<option value="">Select Department</option>
+<option>General</option>
+<option>Dental</option>
+<option>Cardiology</option>
+<option>Pediatrics</option>
+</select>
+<button type="submit">Book Appointment</button>
+<div id="message"></div>
+</form>
+<div id="printData" class="print-data" style="display:none;"></div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Hospital Appointment Booking System</p>
+</footer>
+
+<script src="hospital.js"></script>
+
+</body>
+</html>
